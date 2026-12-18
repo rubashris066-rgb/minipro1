@@ -1,0 +1,34 @@
+Week 1 – Mini Project
+Simple Calculator Using Switch Case
+#include <stdio.h>
+int main()
+{
+    int a = 20, b = 10;
+    char op = '+';
+
+    switch(op)
+    {
+        case '+':
+            printf("Sum = %d", a + b);
+            break;
+
+        case '-':
+            printf("Subtraction = %d", a - b);
+            break;
+
+        case '*':
+            printf("Multiplication = %d", a * b);
+            break;
+
+        case '/':
+            printf("Division = %d", a / b);
+            break;
+
+        default:
+            printf("Invalid Operator");
+    }
+    return 0;
+}
+Output:
+Sum = 30
+Week 1 assignments and mini project completed!
